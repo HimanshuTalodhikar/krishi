@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Krishi Mitra Admin</title>
+<style>
+:root{--g:#1f6f43;--ink:#1b1f1c;--mut:#6b7280;--line:#e5e7eb;--bg:#f6f8f5}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;background:var(--bg);color:var(--ink);font-size:14px}
+header{background:var(--g);color:#fff;padding:12px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header b{font-size:16px}nav button{background:none;border:0;color:#fff;opacity:.75;padding:6px 10px;cursor:pointer;font:inherit;border-radius:6px}
+nav button.on{opacity:1;background:#fff2}.who{margin-left:auto;font-size:12.5px}
+main{max-width:1200px;margin:0 auto;padding:20px 16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}.card small{color:var(--mut)}.card div{font-size:22px;font-weight:600;margin-top:4px}
+.ok{color:#166534}.bad{color:#b91c1c}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f1f5f2;font-size:12.5px;color:#374151}
+.pill{font-size:11.5px;border-radius:10px;padding:2px 8px;background:#eef2ff}.approved{background:#dcfce7}.pending{background:#fef3c7}.rejected,.superseded{background:#fee2e2}
+button.s{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 9px;cursor:pointer;font:inherit;font-size:12.5px}
+button.p{background:var(--g);color:#fff;border:0;border-radius:6px;padding:7px 14px;cursor:pointer;font:inherit}
+form.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;margin:14px 0}
+input,select,textarea{font:inherit;padding:6px 8px;border:1px solid #d1d5db;border-radius:6px;width:100%}
+h2{font-size:16px;margin:18px 0 8px}.mut{color:var(--mut)}
+.login{max-width:380px;margin:80px auto;background:#fff;padding:24px;border-radius:12px;border:1px solid var(--line)}
+.bars div{display:flex;align-items:center;gap:8px;margin:3px 0}.bars span{width:160px;font-size:12.5px}.bars i{height:12px;background:#2e8b57;border-radius:3px;display:block}
+.wrap{overflow-x:auto}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="mock.js"></script>
+<script>
+const $=s=>document.querySelector(s);let TOKEN=null,ROLE=null,TAB='dash';
+try{TOKEN=sessionStorage.getItem('km_tok')}catch(e){}
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function api(p,opt={}){opt.headers={...(opt.headers||{}),Authorization:'Bearer '+TOKEN};const r=await fetch(p,opt);const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.detail||r.status);return j}
+async function boot(){if(!TOKEN)return login();try{ROLE=(await api('/api/admin/whoami')).role;shell()}catch(e){TOKEN=null;login(e.message)}}
+function login(err=''){ $('#app').innerHTML=`<div class="login"><h2>Krishi Mitra · Admin console</h2><p class="mut">Role-based access. Dev tokens: admin-dev-token, reviewer-dev-token, analyst-dev-token</p>
+ <input id="tok" placeholder="Access token" value="admin-dev-token"><p class="bad">${esc(err)}</p><button class="p" id="go">Sign in</button></div>`;
+ $('#go').onclick=()=>{TOKEN=$('#tok').value.trim();try{sessionStorage.setItem('km_tok',TOKEN)}catch(e){}boot()}}
+function shell(){$('#app').innerHTML=`<header><b>🌾 Krishi Mitra · Admin</b><nav>${[['dash','Dashboard'],['docs','Knowledge base'],['gloss','Glossary'],['review','Expert review']].map(([k,l])=>`<button data-t="${k}" class="${k==TAB?'on':''}">${l}</button>`).join('')}</nav>
+ <span class="who">Signed in as <b>${ROLE}</b> · <a href="#" id="out" style="color:#fff">sign out</a></span></header><main id="main">Loading…</main>`;
+ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{TAB=b.dataset.t;shell()});$('#out').onclick=()=>{try{sessionStorage.removeItem('km_tok')}catch(e){}TOKEN=null;login()};
+ ({dash,docs,gloss,review})[TAB]().catch(e=>$('#main').innerHTML='<p class="bad">'+esc(e.message)+'</p>')}
+const pct=v=>v==null?'–':(v*100).toFixed(1)+'%';
+function bars(o){const m=Math.max(1,...Object.values(o));return '<div class="bars">'+Object.entries(o).map(([k,v])=>`<div><span>${esc(k)}</span><i style="width:${v/m*200}px"></i>${v}</div>`).join('')+'</div>'}
+async function dash(){const m=await api('/api/admin/metrics');const e=m.eval;
+ let h=`<h2>Live operations</h2><div class="cards">
+ <div class="card"><small>Queries</small><div>${m.queries}</div></div><div class="card"><small>Fallback rate</small><div>${pct(m.fallback_rate)}</div></div>
+ <div class="card"><small>Latency p50 / p90</small><div>${m.latency_p50??'–'}s / ${m.latency_p90??'–'}s</div></div>
+ <div class="card"><small>Cost / query</small><div>$${m.cost_per_query_usd}</div></div><div class="card"><small>Feedback 👍 / 👎</small><div>${m.feedback_up} / ${m.feedback_down}</div></div>
+ <div class="card"><small>Documents</small><div>${Object.entries(m.documents).map(([k,v])=>`${v} ${k}`).join(', ')||0}</div></div></div>`;
+ if(e){const s=e.summary;h+=`<h2>Offline evaluation <span class="mut">(${esc(e.run_at)}, ${e.n_questions} questions)</span></h2><div class="cards">
+  ${[['Retrieval Recall@5',s.recall_at_5,.85],['Faithfulness',s.faithfulness,.9],['Correct refusal',s.refusal_accuracy,.9],['Answer rate (answerable)',s.answer_rate_answerable,null],['Intent accuracy',s.intent_accuracy,null]].map(([l,v,t])=>`<div class="card"><small>${l}${t?' · target '+t*100+'%':''}</small><div class="${t?(v>=t?'ok':'bad'):''}">${pct(v)}</div></div>`).join('')}
+  ${s.asr_wer!=null?`<div class="card"><small>ASR WER (clean)</small><div>${pct(s.asr_wer)}</div></div>`:''}${s.chrf!=null?`<div class="card"><small>Translation chrF</small><div>${s.chrf.toFixed(1)}</div></div>`:''}
+  <div class="card"><small>Median latency</small><div>${s.latency_p50}s</div></div></div>`}
+ h+=`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px"><div><h2>By intent</h2>${bars(m.by_intent)}</div><div><h2>By decision reason</h2>${bars(m.by_reason)}</div><div><h2>By language / channel</h2>${bars({...m.by_lang,...m.by_channel})}</div></div>
+ <h2>Recent conversations</h2><div class="wrap"><table><tr><th>#</th><th>Time</th><th>Ch</th><th>Lang</th><th>Intent</th><th>Decision</th><th>Question</th><th>Reply</th><th>FB</th></tr>
+ ${m.recent.map(r=>`<tr><td>${r.id}</td><td>${new Date(r.ts*1000).toLocaleString()}</td><td>${r.channel}</td><td>${r.lang}</td><td>${r.intent}</td><td><span class="pill">${r.decision} · ${r.reason}</span></td><td>${esc(r.transcript)}</td><td>${esc((r.answer_local||'').slice(0,140))}</td><td>${r.feedback==1?'👍':r.feedback==-1?'👎':''}</td></tr>`).join('')}</table></div>`;
+ $('#main').innerHTML=h}
+async function docs(){const d=await api('/api/admin/documents');
+ $('#main').innerHTML=`<h2>Upload a document <span class="mut">(admin only; enters as <i>pending</i> and is not retrievable until approved)</span></h2>
+ <form class="grid" id="up"><input type="file" name="file" accept=".pdf,.txt" required><input name="title" placeholder="Title" required><input name="publisher" placeholder="Publisher (e.g. ICAR-CICR)" required>
+ <input name="url" placeholder="Source URL"><select name="language"><option>en</option><option>hi</option><option>mr</option></select>
+ <select name="doc_type"><option>crop_guide</option><option>pest_advisory</option><option>scheme</option></select><input name="crops" placeholder="Crops, comma separated">
+ <input name="states" placeholder="States" value="All India"><input name="published" placeholder="Published (year)"><input name="licence" placeholder="Licence / terms" required><button class="p">Upload</button></form>
+ <h2>Documents (${d.length})</h2><div class="wrap"><table><tr><th>Status</th><th>Title</th><th>Publisher</th><th>Type</th><th>Lang</th><th>Crops / states</th><th>Ver</th><th>Chunks</th><th>Licence</th><th></th></tr>
+ ${d.map(x=>`<tr><td><span class="pill ${x.status}">${x.status}</span>${x.approved_by?'<br><small class="mut">by '+esc(x.approved_by)+'</small>':''}</td><td>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}</td><td>${esc(x.publisher)}</td><td>${x.doc_type}</td><td>${x.language}</td>
+ <td><small>${esc(JSON.parse(x.crops||'[]').join(', '))}<br>${esc(JSON.parse(x.states||'[]').join(', '))}</small></td><td>v${x.version}</td><td>${x.n_chunks}</td><td><small>${esc(x.licence)}</small></td>
+ <td>${x.status!='approved'?`<button class="s" data-a="approve" data-i="${x.id}">Approve</button>`:''}${x.status!='rejected'?`<button class="s" data-a="reject" data-i="${x.id}">Reject</button>`:''}</td></tr>`).join('')}</table></div>`;
+ document.querySelectorAll('[data-a]').forEach(b=>b.onclick=async()=>{b.textContent='…';try{await api(`/api/admin/documents/${b.dataset.i}/${b.dataset.a}`,{method:'POST'});docs()}catch(e){alert(e.message)}});
+ $('#up').onsubmit=async ev=>{ev.preventDefault();try{const r=await api('/api/admin/documents/upload',{method:'POST',body:new FormData(ev.target)});alert(r.result+' – '+r.status);docs()}catch(e){alert(e.message)}}}
+async function gloss(){const g=await api('/api/admin/glossary');
+ $('#main').innerHTML=`<h2>Add or update a term <span class="mut">(used to keep translation and query understanding consistent)</span></h2>
+ <form class="grid" id="gf"><input name="en" placeholder="English" required><input name="hi" placeholder="हिंदी" required><input name="mr" placeholder="मराठी" required><input name="type" placeholder="type (crop, pest, scheme…)"><button class="p">Save</button></form>
+ <h2>Glossary (${g.length} terms)</h2><div class="wrap"><table><tr><th>Type</th><th>English</th><th>Hindi</th><th>Marathi</th></tr>${g.map(t=>`<tr><td>${esc(t.type)}</td><td>${esc(t.en)}</td><td>${esc(t.hi)}</td><td>${esc(t.mr)}</td></tr>`).join('')}</table></div>`;
+ $('#gf').onsubmit=async ev=>{ev.preventDefault();try{await api('/api/admin/glossary',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(ev.target)))});gloss()}catch(e){alert(e.message)}}}
+async function review(){const q=await api('/api/admin/review');
+ $('#main').innerHTML=`<h2>Expert review queue <span class="mut">(refusals, low grounding, 👎 feedback)</span></h2>${q.length?'':'<p class="mut">Nothing to review.</p>'}
+ ${q.map(x=>`<div class="card" style="margin-bottom:10px"><small>#${x.id} · ${new Date(x.ts*1000).toLocaleString()} · ${x.channel} · ${x.lang} · ${x.intent} · <span class="pill">${x.decision} · ${x.reason}</span> ${x.feedback==-1?'👎':''}</small>
+ <p><b>Q:</b> ${esc(x.transcript)}</p><p><b>Reply:</b> ${esc(x.answer_local)}</p><p class="mut"><b>EN:</b> ${esc(x.answer_en)}</p>
+ <textarea rows="2" placeholder="Corrected / expected answer (English)" id="c${x.id}"></textarea>
+ <div style="display:flex;gap:10px;align-items:center;margin-top:6px;flex-wrap:wrap"><input id="s${x.id}" placeholder="Source document (optional)" style="max-width:300px">
+ <label><input type="checkbox" id="a${x.id}" checked style="width:auto"> answerable</label><button class="s" data-r="${x.id}">Mark reviewed + add to eval set</button></div></div>`).join('')}`;
+ document.querySelectorAll('[data-r]').forEach(b=>b.onclick=async()=>{const i=b.dataset.r;try{await api('/api/admin/review/'+i,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({corrected_answer:$('#c'+i).value,source_doc:$('#s'+i).value,answerable:$('#a'+i).checked,add_to_eval:true})});review()}catch(e){alert(e.message)}})}
+boot();
+</script>
+<script>setTimeout(()=>{TAB='review';shell()},150)</script>
+</body>
+</html>

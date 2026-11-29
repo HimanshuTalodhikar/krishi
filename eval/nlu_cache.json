@@ -1,0 +1,248 @@
+{
+ "1": {
+  "query_en": "recommended number of pheromone traps per hectare for pink bollworm in cotton",
+  "intent": "pest_disease",
+  "crop": "cotton",
+  "state": null
+ },
+ "2": {
+  "query_en": "What is the recommended installation density per acre for pheromone traps to control pink bollworm in cotton?",
+  "intent": "pest_disease",
+  "crop": "cotton",
+  "state": null
+ },
+ "3": {
+  "query_en": "When should the cotton crop be removed for the control of pink bollworm?",
+  "intent": "pest_disease",
+  "crop": "cotton",
+  "state": null
+ },
+ "4": {
+  "query_en": "What is the economic threshold level for pink bollworm in cotton bolls?",
+  "intent": "pest_disease",
+  "crop": "cotton",
+  "state": null
+ },
+ "5": {
+  "query_en": "What spacing is recommended for high density planting of cotton?",
+  "intent": "crop_advice",
+  "crop": "cotton",
+  "state": null
+ },
+ "6": {
+  "query_en": "What should be the distance between two rows for high-density planting of cotton?",
+  "intent": "crop_advice",
+  "crop": "cotton",
+  "state": null
+ },
+ "7": {
+  "query_en": "What is the annual financial assistance amount given to farmers under PM-KISAN scheme?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "8": {
+  "query_en": "How much financial assistance is provided under PM-KISAN scheme and in how many installments?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "9": {
+  "query_en": "How much financial assistance is provided per year under the PM-KISAN scheme?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "10": {
+  "query_en": "Who is excluded from PM-KISAN benefits and can income tax payers apply?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "11": {
+  "query_en": "What is the farmer premium rate for kharif crops under the Pradhan Mantri Fasal Bima Yojana (PMFBY)?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "12": {
+  "query_en": "What is the premium percentage to be paid for rabi crops under the crop insurance scheme (PMFBY)?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "13": {
+  "query_en": "What is the premium rate for farmers for horticulture crops under the Pradhan Mantri Fasal Bima Yojana?",
+  "intent": "scheme",
+  "crop": "horticulture",
+  "state": null
+ },
+ "14": {
+  "query_en": "What is the cut-off date for loanee farmers to opt out of PMFBY or how are loanee farmers covered?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "15": {
+  "query_en": "Are crop loans up to 3 lakh rupees on Kisan Credit Card covered by interest subvention?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "16": {
+  "query_en": "Who determines the validity period of the Kisan Credit Card?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "17": {
+  "query_en": "How often is soil tested under the Soil Health Card scheme?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "18": {
+  "query_en": "How many Soil Health Cards have been distributed so far in India?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "19": {
+  "query_en": "What are the components of the PM-KUSUM scheme and how to get a solar pump?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "20": {
+  "query_en": "Which component of PM-KUSUM scheme provides solar pumps?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "21": {
+  "query_en": "How is the drip irrigation subsidy under PMKSY paid to the farmer?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "22": {
+  "query_en": "How can a farmer get a subsidy for drip irrigation?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "23": {
+  "query_en": "What is e-NAM and how does it help farmers sell crops?",
+  "intent": "scheme",
+  "crop": null,
+  "state": null
+ },
+ "24": {
+  "query_en": "What is the eligibility and benefits of the Namo Shetkari Maha Samman Nidhi scheme in Maharashtra?",
+  "intent": "scheme",
+  "crop": null,
+  "state": "Maharashtra"
+ },
+ "25": {
+  "query_en": "What insect pests attack soybean crop?",
+  "intent": "pest_disease",
+  "crop": "soybean",
+  "state": null
+ },
+ "26": {
+  "query_en": "What to do if girdle beetle attacks soybean crop?",
+  "intent": "pest_disease",
+  "crop": "soybean",
+  "state": null
+ },
+ "27": {
+  "query_en": "How to control fall armyworm in maize organically or without chemicals in early stage",
+  "intent": "pest_disease",
+  "crop": "maize",
+  "state": null
+ },
+ "28": {
+  "query_en": "How to control fall armyworm in maize",
+  "intent": "pest_disease",
+  "crop": "maize",
+  "state": null
+ },
+ "29": {
+  "query_en": "How to identify yellow rust disease in wheat crop?",
+  "intent": "pest_disease",
+  "crop": "wheat",
+  "state": null
+ },
+ "30": {
+  "query_en": "What is the recommended seed rate and sowing time for wheat?",
+  "intent": "crop_advice",
+  "crop": "wheat",
+  "state": null
+ },
+ "31": {
+  "query_en": "What is the seed rate per hectare for wheat sowing?",
+  "intent": "crop_advice",
+  "crop": "wheat",
+  "state": null
+ },
+ "32": {
+  "query_en": "How many seeds are required for one hectare of tomato nursery?",
+  "intent": "crop_advice",
+  "crop": "tomato",
+  "state": null
+ },
+ "33": {
+  "query_en": "Which variety should be selected for rabi onion?",
+  "intent": "crop_advice",
+  "crop": "onion",
+  "state": null
+ },
+ "34": {
+  "query_en": "In what type of soil should chickpea be sown?",
+  "intent": "crop_advice",
+  "crop": "chickpea",
+  "state": null
+ },
+ "35": {
+  "query_en": "How should I monitor pod borer in chickpea?",
+  "intent": "pest_disease",
+  "crop": "chickpea",
+  "state": null
+ },
+ "36": {
+  "query_en": "What are the major pests and diseases affecting rice paddy crops?",
+  "intent": "pest_disease",
+  "crop": "paddy",
+  "state": null
+ },
+ "37": {
+  "query_en": "How to manage thrips in onion crop?",
+  "intent": "pest_disease",
+  "crop": "onion",
+  "state": null
+ },
+ "38": {
+  "query_en": "What are the pests of pigeonpea and how to manage pod borer?",
+  "intent": "pest_disease",
+  "crop": "pigeonpea",
+  "state": null
+ },
+ "39": {
+  "query_en": "How to manage sucking pests on cotton crop?",
+  "intent": "pest_disease",
+  "crop": "cotton",
+  "state": null
+ },
+ "40": {
+  "query_en": "What is the recommended release rate per acre for Trichogramma to control pink bollworm?",
+  "intent": "pest_disease",
+  "crop": "cotton",
+  "state": null
+ },
+ "41": {
+  "query_en": "What is the recommended ratio of sand and lime to apply in maize whorls for controlling fall armyworm?",
+  "intent": "pest_disease",
+  "crop": "maize",
+  "state": null
+ }
+}

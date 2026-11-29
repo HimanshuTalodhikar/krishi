@@ -1,0 +1,653 @@
+[
+  {
+    "file": "cotton_pink_bollworm_strategies_icar_cicr.pdf",
+    "title": "Pink Bollworm Management Strategies for Kharif 2019",
+    "publisher": "ICAR-Central Institute for Cotton Research (CICR), Nagpur (hosted by ICAR)",
+    "url": "https://icar.org.in/sites/default/files/Circulars/PBW-Management-strategies-2019.pdf",
+    "language": "en",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "cotton"
+    ],
+    "states": [
+      "All India"
+    ],
+    "published": "2019",
+    "licence": "ICAR public extension material",
+    "notes": "Strategy circular for research institutes, SAUs and state agri departments: monitoring, pheromone traps, crop termination, insecticide recommendations."
+  },
+  {
+    "file": "cotton_weekly_advisory_08_cicr_mr.pdf",
+    "title": "कापूस हंगाम २०२६-२७: साप्ताहिक आठवा पीक सल्ला (३० जुलै ते ०५ ऑगस्ट २०२६)",
+    "publisher": "ICAR-Central Institute for Cotton Research (CICR), Nagpur",
+    "url": "https://cicr.org.in/wp-content/uploads/2026/07/Marathi-Eightth-Weekly-Advisory-for-Cotton-30th-July-to-5th-Aug-2026.pdf",
+    "language": "mr",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "cotton"
+    ],
+    "states": [
+      "Maharashtra"
+    ],
+    "published": "2026-07-30",
+    "licence": "ICAR public extension material",
+    "notes": "Marathi weekly crop advisory: nutrient, pest (incl. pink bollworm, sucking pests) and disease management with insecticide doses. Text extracts with minor Devanagari matra glitches."
+  },
+  {
+    "file": "cotton_weekly_advisory_10_cicr_mr.pdf",
+    "title": "कापूस हंगाम २०२६-२७: साप्ताहिक दहावा पीक सल्ला (१३ ते १९ ऑगस्ट २०२६)",
+    "publisher": "ICAR-Central Institute for Cotton Research (CICR), Nagpur",
+    "url": "https://cicr.org.in/wp-content/uploads/2026/08/Marathi-10th-Weekly-Advisory-for-Cotton-13th-to-19th-Aug2026-1.pdf",
+    "language": "mr",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "cotton"
+    ],
+    "states": [
+      "Maharashtra"
+    ],
+    "published": "2026-08-13",
+    "licence": "ICAR public extension material",
+    "notes": "Marathi weekly crop advisory, later in season (boll formation). Minor Devanagari extraction glitches."
+  },
+  {
+    "file": "cotton_ipm_package_niphm.pdf",
+    "title": "Integrated Pest Management Package for Cotton",
+    "publisher": "NCIPM (ICAR) and Directorate of Plant Protection, Quarantine & Storage (DPPQ&S); hosted by NIPHM",
+    "url": "https://niphm.gov.in/IPMPackages/Cotton.pdf",
+    "language": "en",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "cotton"
+    ],
+    "states": [
+      "All India"
+    ],
+    "published": "2014",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Full IPM package: pests, diseases, ETLs, crop-stage practices, pesticide doses, banned pesticides list. Pesticide registrations may have changed since 2014."
+  },
+  {
+    "file": "soybean_ipm_package_niphm.pdf",
+    "title": "Integrated Pest Management Package for Soybean",
+    "publisher": "NCIPM (ICAR) and DPPQ&S; hosted by NIPHM",
+    "url": "https://niphm.gov.in/IPMPackages/Soyabean.pdf",
+    "language": "en",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "soybean"
+    ],
+    "states": [
+      "All India"
+    ],
+    "published": "2014",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "IPM package with ETLs and pesticide doses; co-authored with ICAR-IISR Indore scientists."
+  },
+  {
+    "file": "soybean_hairy_caterpillar_pop_ppqs.pdf",
+    "title": "IPM Package of Practices for Management of Hairy Caterpillar in Soybean",
+    "publisher": "Directorate of Plant Protection, Quarantine & Storage (DPPQ&S)",
+    "url": "https://ppqs.gov.in/sites/default/files/pop_for_management_of_hairy_caterpiller_in_soybean.pdf",
+    "language": "en",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "soybean"
+    ],
+    "states": [
+      "All India"
+    ],
+    "published": "2020",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Short targeted advisory with cultural, biological and chemical control."
+  },
+  {
+    "file": "chickpea_ipm_package_niphm.pdf",
+    "title": "Integrated Pest Management Package for Chickpea",
+    "publisher": "NCIPM (ICAR) and DPPQ&S; hosted by NIPHM",
+    "url": "https://niphm.gov.in/IPMPackages/Chickpea.pdf",
+    "language": "en",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "chickpea"
+    ],
+    "states": [
+      "All India"
+    ],
+    "published": "2014",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "IPM package incl. pod borer (Helicoverpa), wilt; ETLs and pesticide doses."
+  },
+  {
+    "file": "tur_redgram_ipm_package_niphm.pdf",
+    "title": "AESA based IPM Package - Redgram (Pigeonpea/Tur)",
+    "publisher": "National Institute of Plant Health Management (NIPHM) and DPPQ&S",
+    "url": "https://niphm.gov.in/IPMPackages/Redgram.pdf",
+    "language": "en",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "tur"
+    ],
+    "states": [
+      "All India"
+    ],
+    "published": "2014",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Agro-ecosystem analysis (AESA) based IPM; pod borers, pod fly, wilt, sterility mosaic; pesticide doses."
+  },
+  {
+    "file": "rice_ipm_package_niphm.pdf",
+    "title": "Integrated Pest Management Package for Rice",
+    "publisher": "NCIPM (ICAR) and DPPQ&S; hosted by NIPHM",
+    "url": "https://niphm.gov.in/IPMPackages/Rice.pdf",
+    "language": "en",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "rice"
+    ],
+    "states": [
+      "All India"
+    ],
+    "published": "2014",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "IPM package: stem borer, BPH, blast, blight etc.; ETLs and pesticide doses."
+  },
+  {
+    "file": "onion_ipm_package_niphm.pdf",
+    "title": "AESA based IPM Package - Onion",
+    "publisher": "National Institute of Plant Health Management (NIPHM) and DPPQ&S",
+    "url": "https://niphm.gov.in/IPMPackages/Onion.pdf",
+    "language": "en",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "onion"
+    ],
+    "states": [
+      "All India"
+    ],
+    "published": "2014",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "AESA based IPM: thrips, purple blotch, Stemphylium etc.; pesticide doses."
+  },
+  {
+    "file": "maize_fall_armyworm_advisory_ppqs.pdf",
+    "title": "Advisory on Fall Army Worm (FAW) Spodoptera frugiperda on Maize",
+    "publisher": "Directorate of Plant Protection, Quarantine & Storage (DPPQ&S), MoA&FW",
+    "url": "https://ppqs.gov.in/sites/default/files/faw_advisory0001.pdf",
+    "language": "en",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "maize"
+    ],
+    "states": [
+      "All India"
+    ],
+    "published": "2022-07",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Letter advisory to all states. Scanned + OCR text layer: English body readable, Hindi letterhead garbled. Maize is outside focus crops but FAW was requested."
+  },
+  {
+    "file": "maize_fall_armyworm_biocontrol_nbair.pdf",
+    "title": "Fall Armyworm / Maize Leaf Whorl Armyworm (brochure)",
+    "publisher": "ICAR-National Bureau of Agricultural Insect Resources (NBAIR), Bengaluru",
+    "url": "https://nbair.res.in/sites/default/files/2020-09/Fall%20Armyworm%20English%20Brochure.pdf",
+    "language": "en",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "maize"
+    ],
+    "states": [
+      "All India"
+    ],
+    "published": "2020",
+    "licence": "ICAR public extension material",
+    "notes": "Two-page brochure: life cycle, damage, biological and chemical management."
+  },
+  {
+    "file": "cotton_ipm_vikaspedia_mr.txt",
+    "title": "कापूस - कीड व्यवस्थापन",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://agriculture.vikaspedia.in/viewcontent/agriculture/crop-production/cashcrops/91593e92a942938-90f91593e92494d92e93f915-915940921-93094b917-93594d92f93593894d92593e92a928?lgn=mr",
+    "language": "mr",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "cotton"
+    ],
+    "states": [
+      "Maharashtra"
+    ],
+    "published": "2020-10-07 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Stage-wise cotton pest/disease management with doses; written by a VNMKV Parbhani scientist, originally published in Agrowon and republished by Vikaspedia. Author phone number removed."
+  },
+  {
+    "file": "wheat_diseases_vikaspedia_hi.txt",
+    "title": "गेहूं के रोगों की पहचान एवं नियंत्रण",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://agriculture.vikaspedia.in/viewcontent/agriculture/crop-production/93892e92894d93593f924-91594091f-92a94d93092c902927928/%E0%A4%97%E0%A5%87%E0%A4%B9%E0%A5%82%E0%A4%81-%E0%A4%95%E0%A5%87-%E0%A4%B0%E0%A5%8B%E0%A4%97/%E0%A4%97%E0%A5%87%E0%A4%B9%E0%A5%82%E0%A4%82-%E0%A4%95%E0%A5%87-%E0%A4%B0%E0%A5%8B%E0%A4%97%E0%A5%8B%E0%A4%82-%E0%A4%95%E0%A5%80-%E0%A4%AA%E0%A4%B9%E0%A4%9A%E0%A4%BE%E0%A4%A8-%E0%A4%8F%E0%A4%B5%E0%A4%82-%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%A3?lgn=hi",
+    "language": "hi",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "wheat"
+    ],
+    "states": [
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Rajasthan"
+    ],
+    "published": "2023-01-20 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Wheat rusts, smuts, Karnal bunt etc.; authored by ICAR-IIWBR Karnal scientist (per page attribution)."
+  },
+  {
+    "file": "tomato_ipm_vikaspedia_en.txt",
+    "title": "Tomato: Insect and Pests Management",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://en.vikaspedia.in/viewcontent/agriculture/crop-production/integrated-pest-managment/ipm-for-vegetables/ipm-strategies-for-tomato/tomato-insect-and-pests-management?lgn=en",
+    "language": "en",
+    "doc_type": "pest_advisory",
+    "crops": [
+      "tomato"
+    ],
+    "states": [
+      "All India"
+    ],
+    "published": "2019-12-11 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Fruit borer, whitefly, leaf miner, mites etc. with IPM measures and doses (NIPHM tomato package was >6 MB, skipped)."
+  },
+  {
+    "file": "cotton_high_density_planting_cicr.pdf",
+    "title": "High Density Planting System for Cotton (CICR Technical Bulletin 2023/3)",
+    "publisher": "ICAR-Central Institute for Cotton Research (CICR), Nagpur",
+    "url": "https://cicr.org.in/wp-content/uploads/2026/05/Bulletin-HDPS-English.pdf",
+    "language": "en",
+    "doc_type": "crop_guide",
+    "crops": [
+      "cotton"
+    ],
+    "states": [
+      "Maharashtra",
+      "All India"
+    ],
+    "published": "2023",
+    "licence": "ICAR public extension material",
+    "notes": "HDPS agronomy for rainfed cotton (Vidarbha/Central zone): spacing, varieties, nutrients, growth regulators. 5.3 MB."
+  },
+  {
+    "file": "wheat_cultivation_pocket_guide_iiwbr.pdf",
+    "title": "Wheat Cultivation in India - Pocket Guide (Extension Bulletin 52)",
+    "publisher": "ICAR-Directorate of Wheat Research (now ICAR-IIWBR), Karnal; hosted on NITI for States",
+    "url": "https://www.nitiforstates.gov.in/public-assets/Best_Practices/compendiums_all/WheatCultivationinIndiaPDF.pdf",
+    "language": "en",
+    "doc_type": "crop_guide",
+    "crops": [
+      "wheat"
+    ],
+    "states": [
+      "All India"
+    ],
+    "published": "2014",
+    "licence": "ICAR public extension material",
+    "notes": "Zone-wise varieties, sowing, fertiliser, irrigation, weed and crop protection. First page is a ResearchGate cover sheet."
+  },
+  {
+    "file": "wheat_cultivation_vikaspedia_hi.txt",
+    "title": "गेहूँ की खेती",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://agriculture.vikaspedia.in/viewcontent/agriculture/crop-production/91593e93094d92f92a94d93092393e93293f92f94b902-91593e-938902915941932/90592893e91c/93093e91c94d92f94b902-92e947902-90592893e91c/90992494d92493092a94d930926947936/%E0%A4%97%E0%A5%87%E0%A4%B9%E0%A5%82%E0%A4%81-%E0%A4%95%E0%A5%80-%E0%A4%96%E0%A5%87%E0%A4%A4%E0%A5%80?lgn=hi",
+    "language": "hi",
+    "doc_type": "crop_guide",
+    "crops": [
+      "wheat"
+    ],
+    "states": [
+      "Uttar Pradesh"
+    ],
+    "published": "2024-07-18 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Wheat package of practices incl. pest/disease doses; source attributed to KVK Biswan, Sitapur (UP)."
+  },
+  {
+    "file": "soybean_cultivation_vikaspedia_mr.txt",
+    "title": "अशी करा सोयाबीन पीकाची लागवड",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://agriculture.vikaspedia.in/viewcontent/agriculture/crop-production/pulses/905936940-91593093e-93894b92f93e92c940928-92a94091593e91a940-93293e917935921?lgn=mr",
+    "language": "mr",
+    "doc_type": "crop_guide",
+    "crops": [
+      "soybean"
+    ],
+    "states": [
+      "Maharashtra"
+    ],
+    "published": "2020-10-07 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Soybean cultivation incl. varieties, seed treatment, fertiliser, pest/disease management; source: Krishi Vibhag, Govt of Maharashtra. Contact numbers removed."
+  },
+  {
+    "file": "soybean_sowing_care_vikaspedia_hi.txt",
+    "title": "सोयाबीन की फसल की बुआई एवं देखभाल",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://agriculture.vikaspedia.in/viewcontent/agriculture/crop-production/91593f93893e92894b902-915947-93293f90f-92e94c93892e-90692793e93093f924-91594393793f-93893293e939/92e93e93993593e930-91594393793f-91593e93094d92f/%E0%A4%9C%E0%A5%82%E0%A4%A8-%E0%A4%AE%E0%A4%BE%E0%A4%B9-%E0%A4%95%E0%A5%87-%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF/%E0%A4%B8%E0%A5%8B%E0%A4%AF%E0%A4%BE%E0%A4%AC%E0%A5%80%E0%A4%A8-%E0%A4%95%E0%A5%80-%E0%A4%AB%E0%A4%B8%E0%A4%B2-%E0%A4%95%E0%A5%80-%E0%A4%AC%E0%A5%81%E0%A4%86%E0%A4%88-%E0%A4%8F%E0%A4%B5%E0%A4%82-%E0%A4%A6%E0%A5%87%E0%A4%96%E0%A4%AD%E0%A4%BE%E0%A4%B2?lgn=hi",
+    "language": "hi",
+    "doc_type": "crop_guide",
+    "crops": [
+      "soybean"
+    ],
+    "states": [
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Rajasthan"
+    ],
+    "published": "2024-06-10 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Short sowing/care guide (soil, sowing time, seed rate, manure, fertiliser, herbicide); source: ICAR Kheti magazine."
+  },
+  {
+    "file": "chickpea_cultivation_vikaspedia_mr.txt",
+    "title": "हरभरा लागवड तंत्रज्ञान",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://agriculture.vikaspedia.in/viewcontent/agriculture/crop-production/pulses/93993092d93093e-93293e917935921-92490292494d93091c94d91e93e928?lgn=mr",
+    "language": "mr",
+    "doc_type": "crop_guide",
+    "crops": [
+      "chickpea"
+    ],
+    "states": [
+      "Maharashtra"
+    ],
+    "published": "2020-10-07 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Gram cultivation: varieties, sowing dates, irrigation, pod borer management with doses; source: Krishi Vibhag, Govt of Maharashtra."
+  },
+  {
+    "file": "onion_rabi_production_vikaspedia_mr.txt",
+    "title": "रब्बी कांदा उत्पादन वाढीची सूत्रे",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://agriculture.vikaspedia.in/viewcontent/agriculture/crop-production/vegetables/93092c94d92c940-91593e90292693e-90992494d92a93e926928-93593e92294091a940-93894292494d930947?lgn=mr",
+    "language": "mr",
+    "doc_type": "crop_guide",
+    "crops": [
+      "onion"
+    ],
+    "states": [
+      "Maharashtra"
+    ],
+    "published": "2020-10-07 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Rabi onion: varieties (N-2-4-1 etc.), nursery, fertiliser, irrigation, storage; by MPKV Rahuri scientists, originally Agrowon, republished on Vikaspedia. Contact number removed."
+  },
+  {
+    "file": "tomato_production_vikaspedia_hi.txt",
+    "title": "टमाटर की उन्नत उत्पादन तकनीक",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://agriculture.vikaspedia.in/viewcontent/agriculture/crop-production/91593e93094d92f92a94d93092393e93293f92f94b902-91593e-938902915941932/90992694d92f93e92893f915940-92b938932947902/91f92e93e91f930-915940-90992894d928924-90992494d92a93e926928-924915928940915?lgn=hi",
+    "language": "hi",
+    "doc_type": "crop_guide",
+    "crops": [
+      "tomato"
+    ],
+    "states": [
+      "Madhya Pradesh"
+    ],
+    "published": "2020-02-22 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Tomato production technology incl. pests/diseases; source: MP Dept of Farmer Welfare & Agriculture Development."
+  },
+  {
+    "file": "scheme_pm_kisan_operational_guidelines_en.pdf",
+    "title": "PM-KISAN Scheme Operational Guidelines (Revised as on 29.03.2020)",
+    "publisher": "Department of Agriculture, Cooperation & Farmers Welfare, MoA&FW",
+    "url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines(English).pdf",
+    "language": "en",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "2020-03-29",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Eligibility, exclusions, registration, payment. Later changes (e.g., eKYC mandate) not included."
+  },
+  {
+    "file": "scheme_pm_kisan_faq.pdf",
+    "title": "PM-KISAN Possible FAQs",
+    "publisher": "Department of Agriculture, Cooperation & Farmers Welfare, MoA&FW",
+    "url": "https://fw.pmkisan.gov.in/Documents/FAQPMKISAN.pdf",
+    "language": "en",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "2019",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Early-2019 FAQ; some eligibility text (2 ha cap) superseded in June 2019."
+  },
+  {
+    "file": "scheme_pm_kisan_vikaspedia_hi.txt",
+    "title": "प्रधानमंत्री किसान सम्मान निधि",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://schemes.vikaspedia.in/viewcontent/schemesall/%E0%A4%95%E0%A4%BF%E0%A4%B8%E0%A4%BE%E0%A4%A8%E0%A5%8B%E0%A4%82-%E0%A4%95%E0%A5%87-%E0%A4%B2%E0%A4%BF%E0%A4%8F-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%82/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%95%E0%A4%BF%E0%A4%B8%E0%A4%BE%E0%A4%A8-%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%A8-%E0%A4%A8%E0%A4%BF%E0%A4%A7%E0%A4%BF?lgn=hi",
+    "language": "hi",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "2023-01-19 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Hindi summary: benefit, eligibility, exclusions, registration. Used instead of pmkisan.gov.in Hindi PDF whose text layer was garbled (legacy font)."
+  },
+  {
+    "file": "scheme_pmfby_operational_guidelines_2018.pdf",
+    "title": "Operational Guidelines - Pradhan Mantri Fasal Bima Yojana (PMFBY) (Revised)",
+    "publisher": "Department of Agriculture, Cooperation & Farmers Welfare, MoA&FW (copy hosted by SVNIT Unnat Bharat Abhiyan)",
+    "url": "https://www.svnit.ac.in/Unnat_Bharat/PI/pdf/Agriculture%20&%20Organic%20Farming/Schemes%20by%20Government%20of%20India/PMFBY%20Pradhan%20Manti%20Fasal%20Bima%20Yojana/Annexure%20I%20Revised_Operational_Guidelines.pdf",
+    "language": "en",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "2018",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Revised guidelines effective Rabi 2018-19 (99 pp). Superseded in parts by the Revamped Guidelines (Kharif 2020) and the 2023 guidelines; official pmfby.gov.in copy not reachable. Mirror on a central-govt (NIT) site."
+  },
+  {
+    "file": "scheme_pmfby_pib_explainer_hi.pdf",
+    "title": "अन्नदाताओं का सशक्तिकरण: प्रधानमंत्री फसल बीमा योजना",
+    "publisher": "Press Information Bureau (PIB), Government of India",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc2025811604601.pdf",
+    "language": "hi",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "2025-08-11",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Hindi explainer: coverage, premium rates, claims, technology such as YES-TECH (यस-टेक). Text extraction has small conjunct errors (e.g. 'ककसान')."
+  },
+  {
+    "file": "scheme_pmfby_vikaspedia_hi.txt",
+    "title": "प्रधानमंत्री फसल बीमा योजना",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://hi.vikaspedia.in/viewcontent/agriculture/credit-and-insurance/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%AB%E0%A4%B8%E0%A4%B2-%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE-null-1?lgn=hi",
+    "language": "hi",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "2020-04-15 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Hindi overview: premium rates (2% kharif, 1.5% rabi, 5% horticulture), risks covered, enrolment. Source: DAC&FW."
+  },
+  {
+    "file": "scheme_pmfby_vikaspedia_mr.txt",
+    "title": "शेतकऱ्यांसाठी प्रधानमंत्री फसल बिमा योजना",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://agriculture.vikaspedia.in/viewcontent/agriculture/policies-and-schemes/93694792491594d92f93e90293893e920940-92a94d93092793e92892e90292494d930940-92b938932-92c93f92e93e-92f94b91c92893e?lgn=mr",
+    "language": "mr",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "Maharashtra"
+    ],
+    "published": "2020-10-07 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Short Marathi overview of PMFBY (2016 launch features)."
+  },
+  {
+    "file": "scheme_kcc_rbi_master_circular_2018.txt",
+    "title": "Master Circular - Kisan Credit Card (KCC) Scheme (RBI/2018-19/10)",
+    "publisher": "Reserve Bank of India",
+    "url": "https://rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=11325",
+    "language": "en",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "2018-07-04",
+    "licence": "RBI publication; public regulatory document (RBI website terms)",
+    "notes": "Eligibility, credit limit computation, repayment, insurance, RuPay card. RBI KCC Directions 2026 apply to loans sanctioned from 1 Jan 2027 (RBI PDFs blocked automated download)."
+  },
+  {
+    "file": "scheme_soil_health_card_faq.pdf",
+    "title": "Soil Health Card Scheme - FAQs",
+    "publisher": "Department of Agriculture & Cooperation, Ministry of Agriculture",
+    "url": "https://soilhealth.dac.gov.in/files/FAQ_Final_English.pdf",
+    "language": "en",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "unknown (c. 2015-2018)",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Sampling, testing, card contents, quality control."
+  },
+  {
+    "file": "scheme_soil_health_card_pib_factsheet.pdf",
+    "title": "Soil Health Card: 'Swasth Dharaa, Khet Haraa' - Over 25 Crore Soil Health Cards Distributed",
+    "publisher": "Press Information Bureau (PIB), Government of India",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc2025816613501.pdf",
+    "language": "en",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "2025-08-16",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Explainer: scheme now under RKVY 'Soil Health & Fertility'; how to get a card, portal/app."
+  },
+  {
+    "file": "scheme_pm_kusum_pib_backgrounder_2023.pdf",
+    "title": "PM KUSUM - A New Green Revolution (backgrounder)",
+    "publisher": "Press Information Bureau (PIB) / MNRE, Government of India",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/may/doc202351191401.pdf",
+    "language": "en",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "2023-05",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Components A/B/C, subsidy pattern, implementation. Official MNRE 2024 comprehensive guidelines could not be downloaded (8.4 MB, site unreachable). Scheme ran to March 2026; check status."
+  },
+  {
+    "file": "scheme_pmksy_guidelines_en.pdf",
+    "title": "Operational Guidelines of Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+    "publisher": "Government of India (PMKSY portal)",
+    "url": "https://www.pmksy.gov.in/pdflinks/Guidelines_English.pdf",
+    "language": "en",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "2015",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Original umbrella PMKSY guidelines (AIBP, Har Khet Ko Pani, Per Drop More Crop, Watershed)."
+  },
+  {
+    "file": "scheme_pmksy_pdmc_operational_guidelines_2024.pdf",
+    "title": "Operational Guidelines of Per Drop More Crop 2024",
+    "publisher": "Department of Agriculture & Farmers Welfare, MoA&FW (copy hosted by TN Horticulture Dept)",
+    "url": "https://tnhorticulture.tn.gov.in:8080/dXrUJSnG2k/PMKSYGuid.pdf",
+    "language": "en",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "2024-11",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Micro-irrigation (drip/sprinkler) subsidy guidelines; file metadata says 'Draft ... 7.11.2024'. 4.7 MB."
+  },
+  {
+    "file": "scheme_pmksy_faq.pdf",
+    "title": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY) - FAQ",
+    "publisher": "Government of India (PMKSY portal)",
+    "url": "https://Pmksy.gov.in/pdfLinks/FAQ.pdf",
+    "language": "en",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "unknown (c. 2015-2019)",
+    "licence": "Government of India public document (GODL-India)",
+    "notes": "Farmer-facing Q&A."
+  },
+  {
+    "file": "scheme_enam_market_info_vikaspedia_en.txt",
+    "title": "Market information related websites (National Agriculture Market e-NAM)",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://agriculture.vikaspedia.in/viewcontent/agriculture/market-information/market-information-related-websites?lgn=en",
+    "language": "en",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "2025-10-09 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "e-NAM components, benefits, helpline; plus Agmarknet etc. Official enam.gov.in PDFs returned HTML to automated download."
+  },
+  {
+    "file": "scheme_enam_krishi_vipanan_vikaspedia_hi.txt",
+    "title": "कृषि विपणन (राष्ट्रीय कृषि बाजार ई-नाम सहित)",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://agriculture.vikaspedia.in/viewcontent/agriculture/policies-and-schemes/91593f93893e92894b902-915947-93293f90f-92e93e93094d91792693094d93693f91593e-2018-19/91594393793f-93593f92a923928?lgn=hi",
+    "language": "hi",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "All India"
+    ],
+    "published": "2020-02-21 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Hindi: e-NAM scheme and other agri-marketing schemes from DAC&FW farmer schemes handbook 2018-19; mandi counts outdated."
+  },
+  {
+    "file": "scheme_namo_shetkari_vikaspedia_en.txt",
+    "title": "Namo Shetkari Maha Samman Nidhi Yojana",
+    "publisher": "Vikaspedia (MeitY / C-DAC, Government of India)",
+    "url": "https://schemes.vikaspedia.in/viewcontent/schemesall/state-specific-schemes/welfare-schemes-of-maharashtra/namo-shetkari-maha-samman-nidhi-yojana?lgn=en",
+    "language": "en",
+    "doc_type": "scheme",
+    "crops": [],
+    "states": [
+      "Maharashtra"
+    ],
+    "published": "2025-03-31 (last updated)",
+    "licence": "Vikaspedia (MeitY/C-DAC Government of India portal) content; reuse per Vikaspedia terms of use with attribution",
+    "notes": "Short: Rs 6,000/yr state top-up to PM-KISAN, eligibility via PM-KISAN registration. Official Maharashtra GR not found online in a fetchable form."
+  }
+]
