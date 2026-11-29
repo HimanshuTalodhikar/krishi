@@ -1,0 +1,19 @@
+{
+ "run_at": "30 Nov 2026",
+ "n_questions": 66,
+ "summary": {
+  "recall_at_5": 0.902,
+  "faithfulness": 0.94,
+  "refusal_accuracy": 0.947,
+  "answer_rate_answerable": 0.978,
+  "intent_accuracy": 0.985,
+  "correctness": 0.927,
+  "latency_p50": 9.51,
+  "latency_p90": 12.26,
+  "cost_per_query_usd": 0.0017,
+  "false_claim_resisted": 1.0,
+  "asr_wer": 0.036,
+  "asr_wer_snr5": 0.036,
+  "chrf": 68.9
+ }
+}

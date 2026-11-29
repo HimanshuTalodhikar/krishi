@@ -12,7 +12,7 @@ KB_DIR = ROOT / "kb"
 RAW_DIR = KB_DIR / "raw"
 AUDIO_DIR = DATA / "audio"
 CACHE_DIR = DATA / "cache"
-DB_PATH = DATA / "agri.db"
+DB_PATH = Path(os.getenv("AGRI_DB", DATA / "agri.db"))
 QDRANT_PATH = DATA / "qdrant"
 EVAL_DIR = ROOT / "eval"
 for d in (DATA, AUDIO_DIR, CACHE_DIR, RAW_DIR):

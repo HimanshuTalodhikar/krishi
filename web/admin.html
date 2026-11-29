@@ -31,6 +31,8 @@ h2{font-size:16px;margin:18px 0 8px}.mut{color:var(--mut)}
 <script>
 const $=s=>document.querySelector(s);let TOKEN=null,ROLE=null,TAB='dash';
 try{TOKEN=sessionStorage.getItem('km_tok')}catch(e){}
+// dev convenience: /admin#token=...&tab=docs (token is moved to sessionStorage and removed from the URL)
+{const h=new URLSearchParams(location.hash.slice(1));if(h.get('token')){TOKEN=h.get('token');try{sessionStorage.setItem('km_tok',TOKEN)}catch(e){}}if(h.get('tab'))TAB=h.get('tab');if(location.hash)history.replaceState(null,'',location.pathname)}
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 async function api(p,opt={}){opt.headers={...(opt.headers||{}),Authorization:'Bearer '+TOKEN};const r=await fetch(p,opt);const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.detail||r.status);return j}
 async function boot(){if(!TOKEN)return login();try{ROLE=(await api('/api/admin/whoami')).role;shell()}catch(e){TOKEN=null;login(e.message)}}

@@ -37,9 +37,16 @@ def _whisper():
     return WhisperModel("small", device="cpu", compute_type="int8")
 
 
-def transcribe_whisper(wav: bytes, language: str | None = None) -> dict:
+def _wav_to_float(wav: bytes) -> np.ndarray:
+    """Our audio is already 16 kHz mono PCM16 WAV (audio.normalize), so decode it directly to float32 samples."""
     import io
-    segs, info = _whisper().transcribe(io.BytesIO(wav), language=language, vad_filter=True, beam_size=5)
+    import wave
+    with wave.open(io.BytesIO(wav)) as w:
+        return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+
+
+def transcribe_whisper(wav: bytes, language: str | None = None) -> dict:
+    segs, info = _whisper().transcribe(_wav_to_float(wav), language=language, vad_filter=True, beam_size=5)
     segs = list(segs)
     text = " ".join(s.text.strip() for s in segs)
     conf = float(np.exp(np.mean([s.avg_logprob for s in segs]))) if segs else 0.0

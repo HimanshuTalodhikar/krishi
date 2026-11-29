@@ -34,7 +34,8 @@ def evidence_block(passages: list[dict]) -> str:
 
 
 def answer_from_passages(question: str, passages: list[dict], dosage: bool) -> Answer:
-    extra = ("\nThe farmer asks about chemical doses: be extra strict (rule 5)." if dosage else "")
+    # a spoken safety note is appended to pest/dose answers, so keep those shorter to stay under 30 s of audio
+    extra = ("\nThe farmer asks about chemical doses: be extra strict (rule 5). Use at most 35 words." if dosage else "")
     prompt = f"Evidence:\n{evidence_block(passages)}\n\nFarmer's question: {question}{extra}"
     return llm.generate_json(prompt, Answer, system=GEN_SYSTEM, temperature=0.1, model=GEN_MODEL, thinking=GEN_THINKING)
 
@@ -59,7 +60,7 @@ class Grounding(BaseModel):
     verdicts: list[Verdict]
 
 
-def check_grounding(claims: list[str], evidence: str) -> tuple[float, list[dict]]:
+def check_grounding(claims: list[str], evidence: str, model: str = GROUND_MODEL) -> tuple[float, list[dict]]:
     """Faithfulness = share of answer claims entailed by the evidence (judge = Gemini, temperature 0)."""
     if not claims:
         return 1.0, []
@@ -67,6 +68,6 @@ def check_grounding(claims: list[str], evidence: str) -> tuple[float, list[dict]
               "(paraphrase and translation are fine; any number, dose, date or name must match exactly). "
               "Claims that only name the source or say information is missing count as supported.\n\nClaims:\n" +
               "\n".join(f"- {c}" for c in claims))
-    g = llm.generate_json(prompt, Grounding, temperature=0.0, model=GROUND_MODEL)
+    g = llm.generate_json(prompt, Grounding, temperature=0.0, model=model)
     v = [x.model_dump() for x in g.verdicts]
     return (sum(x["supported"] for x in v) / len(v) if v else 1.0), v

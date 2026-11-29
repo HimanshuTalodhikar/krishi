@@ -4,10 +4,12 @@
 """
 import json
 import statistics
+from contextlib import asynccontextmanager
 import time
 from pathlib import Path
 
 from fastapi import Depends, FastAPI, File, Form, Header, HTTPException, Query, Request, UploadFile
+from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse
 from pydantic import BaseModel
 
@@ -15,13 +17,18 @@ from agri import db, glossary, ingest, pipeline, whatsapp
 from agri.config import AUDIO_DIR, EVAL_DIR, RAW_DIR, ROLE_TOKENS, VOICE_RETENTION_DAYS, WA_VERIFY_TOKEN
 from agri.index import Index, build
 
-app = FastAPI(title="Krishi Mitra – Voice-First Agri Assistant API", version="1.0")
 WEB = Path(__file__).parent / "web"
 
 
-@app.on_event("startup")
-def warm():
-    glossary.terms(); Index.get()
+@asynccontextmanager
+async def lifespan(_app):
+    """Load glossary, vector index, embedding model and reranker once, before the first farmer query."""
+    from agri.retrieve import _reranker
+    glossary.terms(); Index.get(); _reranker()
+    yield
+
+
+app = FastAPI(title="Krishi Mitra – Voice-First Agri Assistant API", version="1.0", lifespan=lifespan)
 
 
 # ------------------------------------------------------------------ farmer channel
@@ -48,8 +55,9 @@ async def ask(text: str | None = Form(None), lang: str | None = Form(None), user
     data = await audio.read() if audio else None
     if not data and not (text and text.strip()):
         raise HTTPException(422, "send text or audio")
-    res = pipeline.run(text=text, audio_bytes=data, lang_pref=lang, user=user, channel="web")
-    return {k: v for k, v in res.items() if k != "audio_bytes"}
+    # the pipeline is blocking (model inference, HTTP calls, asyncio.run for TTS): run it off the event loop
+    res = await run_in_threadpool(pipeline.run, text=text, audio_bytes=data, lang_pref=lang, user=user, channel="web")
+    return res
 
 
 class Feedback(BaseModel):
@@ -82,7 +90,9 @@ async def wa_inbound(request: Request, x_hub_signature_256: str | None = Header(
     if not whatsapp.valid_signature(body, x_hub_signature_256):
         raise HTTPException(401)
     # Production: enqueue to Celery/Redis and return 200 immediately (WhatsApp retries after ~20 s).
-    return {"results": whatsapp.handle(json.loads(body), whatsapp.CloudAPI(), pipeline.run)}
+    tr = whatsapp.transport()
+    results = await run_in_threadpool(whatsapp.handle, json.loads(body), tr, pipeline.run)
+    return {"results": results, **({"dry_run_sent": tr.sent} if isinstance(tr, whatsapp.DryRun) else {})}
 
 
 # ------------------------------------------------------------------ admin (role-based)
@@ -148,7 +158,6 @@ def gl_add(t: Term, r=Depends(role("admin"))):
 
 @app.get("/api/admin/review")
 def review_queue(r=Depends(role("reviewer")), include_reviewed: bool = False):
-    where = "(decision!='answer' OR confidence_low=1 OR feedback=-1)"
     rows = db.q(f"""SELECT *, CASE WHEN json_extract(scores,'$.grounding') < 0.9 THEN 1 ELSE 0 END confidence_low
                     FROM interactions ORDER BY ts DESC LIMIT 300""")
     rows = [x for x in rows if (x["decision"] != "answer" or x["confidence_low"] or x["feedback"] == -1)

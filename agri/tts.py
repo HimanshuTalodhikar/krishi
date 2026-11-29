@@ -10,7 +10,7 @@ from .config import TTS_VOICES
 async def _edge(text: str, voice: str) -> bytes:
     import edge_tts
     buf = io.BytesIO()
-    async for chunk in edge_tts.Communicate(text, voice, rate="-5%").stream():
+    async for chunk in edge_tts.Communicate(text, voice, rate="+0%").stream():
         if chunk["type"] == "audio":
             buf.write(chunk["data"])
     return buf.getvalue()

@@ -70,7 +70,7 @@ async function send({text,blob}){
  catch(e){$('#typing').textContent='';add('⚠️ '+esc(e.message),'bot')}}
 function render(j){
  if(j.input_type=='voice'&&j.transcript){const m=[...document.querySelectorAll('.me')].pop();m.insertAdjacentHTML('beforeend',`<div class="meta">“${esc(j.transcript)}”</div>`)}
- const src=(j.sources||[]).map(s=>`<span class="src" title="${esc(s.title)}">📄 ${esc(s.publisher||s.title)}${s.data_as_of?' · as of '+esc(s.data_as_of):''}</span>`).join('');
+ const seen=new Set();const src=(j.sources||[]).filter(s=>{const k=s.publisher||s.title;if(seen.has(k))return false;seen.add(k);return true}).map(s=>`<span class="src" title="${esc(s.title)}">📄 ${esc(s.publisher||s.title)}${s.data_as_of?' · as of '+esc(s.data_as_of):''}</span>`).join('');
  const showSrc=j.decision=='answer'&&j.reason!='GREETING';
  const d=add(`${esc(j.reply)}${j.audio_url?`<audio controls autoplay src="${j.audio_url}"></audio>`:''}
   ${showSrc?'<div>'+src+'</div>':''}<div class="meta">${j.latency.total}s · <span class="badge ${j.decision}">${j.decision} · ${j.reason}</span>
@@ -102,7 +102,9 @@ $('#mic').onclick=async()=>{
  rec=new MediaRecorder(stream);chunks=[];rec.ondataavailable=e=>chunks.push(e.data);
  rec.onstop=()=>{stream.getTracks().forEach(t=>t.stop());$('#mic').classList.remove('rec');$('#typing').textContent='';send({blob:new Blob(chunks,{type:rec.mimeType})})};
  rec.start();$('#mic').classList.add('rec');$('#typing').textContent=UI[lang].listen};
-setLang('hi');add(UI.hi.hi,'bot');
+{const qp=new URLSearchParams(location.search);const l=qp.get('lang')||'hi';setLang(l);add(UI[l].hi,'bot');
+ // demo links: /?lang=mr&ask=...  (several ask= params are sent in order)
+ (async()=>{for(const q of qp.getAll('ask'))await send({text:q})})()}
 </script>
 </body>
 </html>

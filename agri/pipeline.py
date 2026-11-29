@@ -100,7 +100,7 @@ def run(text: str | None = None, audio_bytes: bytes | None = None, lang_pref: st
                     data = tools.mandi_prices(e.commodity or e.crop, state, None, e.mandi)
             sig.tool_ok = bool(data) and not data.get("error") and bool(data.get("records", data.get("days")))
         except Exception as ex:
-            data, sig.tool_ok = {"error": str(ex)}, False
+            data, sig.tool_ok = {"error": f"{type(ex).__name__}: {ex}"}, False
         lat["tool"] = time.time() - t
         res["tool"] = {"name": u.intent, "data": data}
         if sig.tool_ok:
@@ -141,7 +141,8 @@ def run(text: str | None = None, audio_bytes: bytes | None = None, lang_pref: st
     res.update(lang=lang, decision=d.action, reason=d.reason, confidence=d.confidence, reply=reply,
                answer_en=answer_en, latency={k: round(v, 2) for k, v in lat.items()},
                signals={"asr_conf": sig.asr_conf, "top_rerank": sig.top_rerank, "grounding": sig.grounding,
-                        "dosage": sig.dosage, "intent": sig.intent},
+                        "dosage": sig.dosage, "intent": sig.intent,
+                        **({"tool_error": data.get("error")} if res.get("tool") and isinstance(data, dict) and data.get("error") else {})},
                tokens={"in": tin, "out": tout}, cost_usd=round(llm.cost_usd(tin, tout), 5),
                audio_url=f"/audio/{audio_path.name}" if audio_path else None)
     # 6. session + log

@@ -1,0 +1,163 @@
+{
+ "n": 15,
+ "rows": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "glossary": true,
+   "lang": "hi",
+   "chrF++": 71.2,
+   "term_accuracy": 0.966
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "glossary": true,
+   "lang": "mr",
+   "chrF++": 66.6,
+   "term_accuracy": 0.828
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "glossary": false,
+   "lang": "hi",
+   "chrF++": 64.6,
+   "term_accuracy": 0.759
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "glossary": false,
+   "lang": "mr",
+   "chrF++": 58.3,
+   "term_accuracy": 0.621
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "glossary": true,
+   "lang": "hi",
+   "chrF++": 84.3,
+   "term_accuracy": 0.966
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "glossary": true,
+   "lang": "mr",
+   "chrF++": 74.4,
+   "term_accuracy": 0.69
+  }
+ ],
+ "samples": [
+  {
+   "model": "gemini-3.5-flash-lite",
+   "glossary": true,
+   "lang": "hi",
+   "examples": [
+    [
+     "Install pheromone traps at five per hectare to monitor pink bollworm in cotton.",
+     "कपास में गुलाबी सुंडी की निगरानी के लिए प्रति हेक्टेयर पाँच फेरोमोन ट्रैप / गंध पाश लगाएँ।"
+    ],
+    [
+     "Under PM-KISAN, eligible farmers get six thousand rupees a year in three instalments.",
+     "पीएम-किसान सम्मान निधि के तहत, पात्र किसानों को साल में छह हजार रुपये तीन किश्तों में मिलते हैं।"
+    ],
+    [
+     "For kharif crops the farmer pays a premium of two percent under the crop insurance scheme.",
+     "खरीफ फसलों के लिए किसान प्रधानमंत्री फसल बीमा योजना के तहत दो प्रतिशत प्रीमियम देता है।"
+    ]
+   ]
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "glossary": true,
+   "lang": "mr",
+   "examples": [
+    [
+     "Install pheromone traps at five per hectare to monitor pink bollworm in cotton.",
+     "कापूस पिकामध्ये गुलाबी बोंडअळीच्या सर्वेक्षणासाठी प्रति हेक्टर पाच कामगंध सापळे लावा."
+    ],
+    [
+     "Under PM-KISAN, eligible farmers get six thousand rupees a year in three instalments.",
+     "पीएम-किसान सन्मान निधी अंतर्गत पात्र शेतकऱ्यांना वर्षाला सहा हजार रुपये तीन हप्त्यांमध्ये मिळतात."
+    ],
+    [
+     "For kharif crops the farmer pays a premium of two percent under the crop insurance scheme.",
+     "खरीप पिकांसाठी शेतकरी प्रधानमंत्री पीक विमा योजना अंतर्गत दोन टक्के हप्ता भरतात."
+    ]
+   ]
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "glossary": false,
+   "lang": "hi",
+   "examples": [
+    [
+     "Install pheromone traps at five per hectare to monitor pink bollworm in cotton.",
+     "कपास में गुलाबी सुंडी (pink bollworm) की निगरानी के लिए पांच प्रति हेक्टेयर की दर से फेरोमोन ट्रैप (pheromone traps) लगाएं।"
+    ],
+    [
+     "Under PM-KISAN, eligible farmers get six thousand rupees a year in three instalments.",
+     "PM-KISAN योजना के तहत, पात्र किसानों को साल के छह हज़ार रुपये तीन किस्तों में मिलते हैं।"
+    ],
+    [
+     "For kharif crops the farmer pays a premium of two percent under the crop insurance scheme.",
+     "खरीफ फसलों के लिए किसान फसल बीमा योजना के तहत दो प्रतिशत प्रीमियम देता है।"
+    ]
+   ]
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "glossary": false,
+   "lang": "mr",
+   "examples": [
+    [
+     "Install pheromone traps at five per hectare to monitor pink bollworm in cotton.",
+     "कपाशीमध्ये गुलाबी बोंडअळीच्या नियंत्रणासाठी पाच प्रति हेक्टर याप्रमाणे फेरमोन ट्रॅप लावा."
+    ],
+    [
+     "Under PM-KISAN, eligible farmers get six thousand rupees a year in three instalments.",
+     "PM-KISAN योजनेअंतर्गत, पात्र शेतकऱ्यांना वर्षाला सहा हजार रुपये तीन हप्त्यांत मिळतात."
+    ],
+    [
+     "For kharif crops the farmer pays a premium of two percent under the crop insurance scheme.",
+     "खरीप पिकांसाठी शेतकरी पीक विमा योजनेअंतर्गत दोन टक्के हप्ता भरतो."
+    ]
+   ]
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "glossary": true,
+   "lang": "hi",
+   "examples": [
+    [
+     "Install pheromone traps at five per hectare to monitor pink bollworm in cotton.",
+     "कपास में गुलाबी सुंडी की निगरानी के लिए प्रति हेक्टेयर पाँच फेरोमोन ट्रैप लगाएं।"
+    ],
+    [
+     "Under PM-KISAN, eligible farmers get six thousand rupees a year in three instalments.",
+     "पीएम-किसान सम्मान निधि के तहत, पात्र किसानों को साल में तीन किस्तों में छह हजार रुपये मिलते हैं।"
+    ],
+    [
+     "For kharif crops the farmer pays a premium of two percent under the crop insurance scheme.",
+     "खरीफ फसलों के लिए प्रधानमंत्री फसल बीमा योजना के तहत किसान दो प्रतिशत प्रीमियम देता है।"
+    ]
+   ]
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "glossary": true,
+   "lang": "mr",
+   "examples": [
+    [
+     "Install pheromone traps at five per hectare to monitor pink bollworm in cotton.",
+     "कापसामध्ये गुलाबी बोंडअळीवर लक्ष ठेवण्यासाठी प्रति हेक्टर पाच कामगंध सापळे लावा."
+    ],
+    [
+     "Under PM-KISAN, eligible farmers get six thousand rupees a year in three instalments.",
+     "पीएम-किसान सन्मान निधी अंतर्गत पात्र शेतकऱ्यांना वर्षाला तीन हप्त्यांत सहा हजार रुपये मिळतात."
+    ],
+    [
+     "For kharif crops the farmer pays a premium of two percent under the crop insurance scheme.",
+     "प्रधानमंत्री पीक विमा योजनेअंतर्गत खरीप पिकांसाठी शेतकरी दोन टक्के हप्ता भरतात."
+    ]
+   ]
+  }
+ ]
+}

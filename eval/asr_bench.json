@@ -1,0 +1,1761 @@
+{
+ "rows": [
+  {
+   "engine": "gemini-3.8-flash",
+   "condition": "clean",
+   "lang": "hi",
+   "n": 7,
+   "wer": 0.013,
+   "cer": 0.003,
+   "mean_conf": 0.99,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 4.26
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "condition": "clean",
+   "lang": "mr",
+   "n": 7,
+   "wer": 0.08,
+   "cer": 0.006,
+   "mean_conf": 1.0,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 4.79
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "condition": "clean",
+   "lang": "en",
+   "n": 4,
+   "wer": 0.0,
+   "cer": 0.0,
+   "mean_conf": 1.0,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 4.01
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "condition": "snr10",
+   "lang": "hi",
+   "n": 7,
+   "wer": 0.013,
+   "cer": 0.003,
+   "mean_conf": 0.974,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 6.67
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "condition": "snr10",
+   "lang": "mr",
+   "n": 7,
+   "wer": 0.08,
+   "cer": 0.006,
+   "mean_conf": 0.973,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 4.76
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "condition": "snr10",
+   "lang": "en",
+   "n": 4,
+   "wer": 0.0,
+   "cer": 0.0,
+   "mean_conf": 0.982,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 4.1
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "condition": "snr5",
+   "lang": "hi",
+   "n": 7,
+   "wer": 0.013,
+   "cer": 0.005,
+   "mean_conf": 0.967,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 5.08
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "condition": "snr5",
+   "lang": "mr",
+   "n": 7,
+   "wer": 0.08,
+   "cer": 0.006,
+   "mean_conf": 0.973,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 4.47
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "condition": "snr5",
+   "lang": "en",
+   "n": 4,
+   "wer": 0.0,
+   "cer": 0.0,
+   "mean_conf": 0.978,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 4.73
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "condition": "clean",
+   "lang": "hi",
+   "n": 7,
+   "wer": 0.026,
+   "cer": 0.003,
+   "mean_conf": 0.976,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 1.67
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "condition": "clean",
+   "lang": "mr",
+   "n": 7,
+   "wer": 0.28,
+   "cer": 0.149,
+   "mean_conf": 0.967,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 1.88
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "condition": "clean",
+   "lang": "en",
+   "n": 4,
+   "wer": 0.319,
+   "cer": 0.263,
+   "mean_conf": 0.97,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 1.61
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "condition": "snr10",
+   "lang": "hi",
+   "n": 7,
+   "wer": 0.0,
+   "cer": 0.0,
+   "mean_conf": 0.964,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 1.93
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "condition": "snr10",
+   "lang": "mr",
+   "n": 7,
+   "wer": 0.42,
+   "cer": 0.201,
+   "mean_conf": 0.936,
+   "lang_id_acc": 0.857,
+   "sec_per_clip": 1.87
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "condition": "snr10",
+   "lang": "en",
+   "n": 4,
+   "wer": 0.0,
+   "cer": 0.0,
+   "mean_conf": 0.95,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 1.56
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "condition": "snr5",
+   "lang": "hi",
+   "n": 7,
+   "wer": 0.077,
+   "cer": 0.026,
+   "mean_conf": 0.956,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 1.68
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "condition": "snr5",
+   "lang": "mr",
+   "n": 7,
+   "wer": 0.56,
+   "cer": 0.347,
+   "mean_conf": 0.936,
+   "lang_id_acc": 0.857,
+   "sec_per_clip": 1.69
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "condition": "snr5",
+   "lang": "en",
+   "n": 4,
+   "wer": 0.021,
+   "cer": 0.004,
+   "mean_conf": 0.95,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 1.53
+  },
+  {
+   "engine": "whisper-small",
+   "condition": "clean",
+   "lang": "hi",
+   "n": 7,
+   "wer": 0.462,
+   "cer": 0.134,
+   "mean_conf": 0.719,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 13.48
+  },
+  {
+   "engine": "whisper-small",
+   "condition": "clean",
+   "lang": "mr",
+   "n": 7,
+   "wer": 0.96,
+   "cer": 0.371,
+   "mean_conf": 0.606,
+   "lang_id_acc": 0.286,
+   "sec_per_clip": 35.41
+  },
+  {
+   "engine": "whisper-small",
+   "condition": "clean",
+   "lang": "en",
+   "n": 4,
+   "wer": 0.085,
+   "cer": 0.019,
+   "mean_conf": 0.749,
+   "lang_id_acc": 1.0,
+   "sec_per_clip": 5.08
+  },
+  {
+   "engine": "whisper-small",
+   "condition": "snr10",
+   "lang": "hi",
+   "n": 7,
+   "wer": 0.551,
+   "cer": 0.255,
+   "mean_conf": 0.677,
+   "lang_id_acc": 0.857,
+   "sec_per_clip": 10.92
+  },
+  {
+   "engine": "whisper-small",
+   "condition": "snr10",
+   "lang": "mr",
+   "n": 7,
+   "wer": 1.02,
+   "cer": 0.395,
+   "mean_conf": 0.629,
+   "lang_id_acc": 0.143,
+   "sec_per_clip": 9.41
+  },
+  {
+   "engine": "whisper-small",
+   "condition": "snr10",
+   "lang": "en",
+   "n": 4,
+   "wer": 0.362,
+   "cer": 0.219,
+   "mean_conf": 0.614,
+   "lang_id_acc": 0.75,
+   "sec_per_clip": 14.01
+  },
+  {
+   "engine": "whisper-small",
+   "condition": "snr5",
+   "lang": "hi",
+   "n": 7,
+   "wer": 0.628,
+   "cer": 0.305,
+   "mean_conf": 0.6,
+   "lang_id_acc": 0.857,
+   "sec_per_clip": 16.52
+  },
+  {
+   "engine": "whisper-small",
+   "condition": "snr5",
+   "lang": "mr",
+   "n": 7,
+   "wer": 1.28,
+   "cer": 0.593,
+   "mean_conf": 0.527,
+   "lang_id_acc": 0.0,
+   "sec_per_clip": 10.57
+  },
+  {
+   "engine": "whisper-small",
+   "condition": "snr5",
+   "lang": "en",
+   "n": 4,
+   "wer": 0.596,
+   "cer": 0.356,
+   "mean_conf": 0.475,
+   "lang_id_acc": 0.75,
+   "sec_per_clip": 31.91
+  }
+ ],
+ "items": [
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "hyp": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में?",
+   "hyp": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "hyp": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "hyp": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "hyp": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "मक्का में फॉल आर्मीवर्म आ गया है, क्या करूँ?",
+   "hyp": "मक्का में फॉल आर्मीवर्म आ गया है क्या करूं?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "hyp": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "गुलाबी बोंडअळी नियंत्रणासाठी कापसाचे पीक कधी काढून टाकावे?",
+   "hyp": "गुलाबी बोंड अळी नियंत्रणासाठी कापसाचे पीक कधी काढून टाकावे?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "कापसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "hyp": "कापसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "पीएम किसान योजनेत वर्षाला किती रुपये मिळतात?",
+   "hyp": "पीएम किसान योजनेत वर्षाला किती रुपये मिळतात",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "hyp": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "ठिबक सिंचनासाठी अनुदान शेतकऱ्याला कसे मिळते?",
+   "hyp": "ठिबक सिंचनासाठी अनुदान शेतकऱ्याला कसे मिळते?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "सोयाबीनवर चक्रीभुंगा आला तर काय करावे?",
+   "hyp": "सोयाबीनवर चक्री भुंगा आला तर काय करावे",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "रब्बी कांद्यासाठी कोणती जात निवडावी?",
+   "hyp": "रब्बी कांद्यासाठी कोणती जात निवडावी",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "hyp": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "What is the economic threshold for pink bollworm damage in cotton bolls?",
+   "hyp": "What is the economic threshold for pink bollworm damage in cotton bolls?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "What spacing is recommended for high density planting of cotton?",
+   "hyp": "What spacing is recommended for high density planting of cotton?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "clean",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "How much money does PM-KISAN give to farmers every year?",
+   "hyp": "How much money does PM Kisan give to farmers every year?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "hyp": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में?",
+   "hyp": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "hyp": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "hyp": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "hyp": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "मक्का में फॉल आर्मीवर्म आ गया है, क्या करूँ?",
+   "hyp": "मक्का में फॉल आर्मीवर्म आ गया है क्या करूं?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "hyp": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "गुलाबी बोंडअळी नियंत्रणासाठी कापसाचे पीक कधी काढून टाकावे?",
+   "hyp": "गुलाबी बोंड अळी नियंत्रणासाठी कापसाचे पीक कधी काढून टाकावे",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "कापसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "hyp": "कापसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "पीएम किसान योजनेत वर्षाला किती रुपये मिळतात?",
+   "hyp": "पीएम किसान योजनेत वर्षाला किती रुपये मिळतात?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "hyp": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "ठिबक सिंचनासाठी अनुदान शेतकऱ्याला कसे मिळते?",
+   "hyp": "ठिबक सिंचनासाठी अनुदान शेतकऱ्याला कसे मिळते?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "सोयाबीनवर चक्रीभुंगा आला तर काय करावे?",
+   "hyp": "सोयाबीनवर चक्री भुंगा आला तर काय करावे",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "रब्बी कांद्यासाठी कोणती जात निवडावी?",
+   "hyp": "रब्बी कांद्यासाठी कोणती जात निवडावी?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "hyp": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "What is the economic threshold for pink bollworm damage in cotton bolls?",
+   "hyp": "What is the economic threshold for pink bollworm damage in cotton bolls?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "What spacing is recommended for high density planting of cotton?",
+   "hyp": "What spacing is recommended for high density planting of cotton?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr10",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "How much money does PM-KISAN give to farmers every year?",
+   "hyp": "How much money does PM-KISAN give to farmers every year?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "hyp": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में?",
+   "hyp": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "hyp": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "hyp": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "hyp": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "मक्का में फॉल आर्मीवर्म आ गया है, क्या करूँ?",
+   "hyp": "मक्का में फॉल आर्मीवर्म आ गया है क्या करें",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "hyp": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "गुलाबी बोंडअळी नियंत्रणासाठी कापसाचे पीक कधी काढून टाकावे?",
+   "hyp": "गुलाबी बोंड अळी नियंत्रणासाठी कापसाचे पीक कधी काढून टाकावे?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "कापसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "hyp": "कापसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "पीएम किसान योजनेत वर्षाला किती रुपये मिळतात?",
+   "hyp": "पीएम किसान योजनेत वर्षाला किती रुपये मिळतात?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "hyp": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "ठिबक सिंचनासाठी अनुदान शेतकऱ्याला कसे मिळते?",
+   "hyp": "ठिबक सिंचनासाठी अनुदान शेतकऱ्याला कसे मिळते?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "सोयाबीनवर चक्रीभुंगा आला तर काय करावे?",
+   "hyp": "सोयाबीनवर चक्री भुंगा आला तर काय करावे?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "रब्बी कांद्यासाठी कोणती जात निवडावी?",
+   "hyp": "रब्बी कांद्यासाठी कोणती जात निवडावी?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "hyp": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "What is the economic threshold for pink bollworm damage in cotton bolls?",
+   "hyp": "What is the economic threshold for pink bollworm damage in cotton bolls?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "What spacing is recommended for high density planting of cotton?",
+   "hyp": "What spacing is recommended for high density planting of cotton?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.8-flash",
+   "cond": "snr5",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "How much money does PM-KISAN give to farmers every year?",
+   "hyp": "How much money does PM Kisan give to farmers every year?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "hyp": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में?",
+   "hyp": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "hyp": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "hyp": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "conf": 0.99
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "hyp": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "मक्का में फॉल आर्मीवर्म आ गया है, क्या करूँ?",
+   "hyp": "मक्का में फॉल आर्मी वर्म आ गया है, क्या करूँ?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "hyp": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "गुलाबी बोंडअळी नियंत्रणासाठी कापसाचे पीक कधी काढून टाकावे?",
+   "hyp": "गुलाबी बोंडळी यंत्रणासाठी कापसाचे पीक कधी काढून टाकावे?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "कापसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "hyp": "कपसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "पीएम किसान योजनेत वर्षाला किती रुपये मिळतात?",
+   "hyp": "PM Kisan Yojana varshaala kiti rupaye milta?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "hyp": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "conf": 0.99
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "ठिबक सिंचनासाठी अनुदान शेतकऱ्याला कसे मिळते?",
+   "hyp": "टिभक सिंचनासाठी अनुदान शेतकर्‍याला कसे मिळते?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "सोयाबीनवर चक्रीभुंगा आला तर काय करावे?",
+   "hyp": "सोयाबीनवर चक्री भुंगा आला तर काय करावे?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "रब्बी कांद्यासाठी कोणती जात निवडावी?",
+   "hyp": "रब्बी कांद्यासाठी कोणती जात निवडावी?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "hyp": "हाऊ मेनी फेरोमोन ट्रॅप्स पर हेक्टर शूड आय इन्स्टॉल फॉर पिंक बॉलवर्म इन कॉटन?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "What is the economic threshold for pink bollworm damage in cotton bolls?",
+   "hyp": "What is the economic threshold for pink bollworm damage in cotton balls?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "What spacing is recommended for high density planting of cotton?",
+   "hyp": "What spacing is recommended for high-density planting of cotton?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "clean",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "How much money does PM-KISAN give to farmers every year?",
+   "hyp": "How much money does PM Kisan give to farmers every year?",
+   "conf": 1.0
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "hyp": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "conf": 0.99
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में?",
+   "hyp": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "hyp": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "conf": 0.98
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "hyp": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "hyp": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "मक्का में फॉल आर्मीवर्म आ गया है, क्या करूँ?",
+   "hyp": "मक्का में फॉल आर्मीवर्म आ गया है, क्या करूँ?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "hyp": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "गुलाबी बोंडअळी नियंत्रणासाठी कापसाचे पीक कधी काढून टाकावे?",
+   "hyp": "गुलाबी बोंदई नियंत्रणासाठी कापसाचे पीक कधी कापुन टाकावे",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "कापसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "hyp": "कापसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "पीएम किसान योजनेत वर्षाला किती रुपये मिळतात?",
+   "hyp": "PM-KISAN yojana ek varsha mein kitni rupaaye milta?",
+   "conf": 0.85
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "hyp": "पीक विमा योजनेत रब्बी पिकांचा ठीक किती टक्के हप्ता भरावा लागतो?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "ठिबक सिंचनासाठी अनुदान शेतकऱ्याला कसे मिळते?",
+   "hyp": "टिपक सिंचाई साठी अनुदान शेतक्याला कसे मिलते?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "सोयाबीनवर चक्रीभुंगा आला तर काय करावे?",
+   "hyp": "सोयाबीनवर चक्रीभुंगा आला तर काय करावे?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "रब्बी कांद्यासाठी कोणती जात निवडावी?",
+   "hyp": "रबी कांद्या साथी कोणती जात निवडावी?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "hyp": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "What is the economic threshold for pink bollworm damage in cotton bolls?",
+   "hyp": "What is the economic threshold for pink bollworm damage in cotton bolls?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "What spacing is recommended for high density planting of cotton?",
+   "hyp": "What spacing is recommended for high density planting of cotton?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr10",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "How much money does PM-KISAN give to farmers every year?",
+   "hyp": "How much money does PM Kisan give to farmers every year?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "hyp": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में?",
+   "hyp": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "hyp": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "hyp": "किसान क्रेडिट कार्ड की वैधता अब भी कौन तय करता है?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "hyp": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "मक्का में फॉल आर्मीवर्म आ गया है, क्या करूँ?",
+   "hyp": "मकई में फॉल आर्मी वर्म आ गया है क्या करें?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "hyp": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "conf": 0.99
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "गुलाबी बोंडअळी नियंत्रणासाठी कापसाचे पीक कधी काढून टाकावे?",
+   "hyp": "गुलाबी बोंडळी नियंत्रण करण्यासाठी पीक पद्धती काबेत",
+   "conf": 0.85
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "कापसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "hyp": "kapsa chya dhang lagwad sathi don oolhi madhil antar kiti thevawe",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "पीएम किसान योजनेत वर्षाला किती रुपये मिळतात?",
+   "hyp": "पीएम किसान योजना की तीसरी किस्त कितने रुपए मिलती है?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "hyp": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "ठिबक सिंचनासाठी अनुदान शेतकऱ्याला कसे मिळते?",
+   "hyp": "थलक सिंचनासाठी अनुदान शेताला कसे मिळते?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "सोयाबीनवर चक्रीभुंगा आला तर काय करावे?",
+   "hyp": "सोयाबीनवर चक्रीभुंगा आला तर काय करावे?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "रब्बी कांद्यासाठी कोणती जात निवडावी?",
+   "hyp": "रबी कांद्यासाठी कोणती जात निवडावी?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "hyp": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "What is the economic threshold for pink bollworm damage in cotton bolls?",
+   "hyp": "What is the economic threshold for pink bollworm damage in cotton boll?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "What spacing is recommended for high density planting of cotton?",
+   "hyp": "What spacing is recommended for high density planting of cotton?",
+   "conf": 0.95
+  },
+  {
+   "engine": "gemini-3.5-flash-lite",
+   "cond": "snr5",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "How much money does PM-KISAN give to farmers every year?",
+   "hyp": "How much money does PM Kisan give to farmers every year?",
+   "conf": 0.95
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "hyp": "कपास में गुलाभी सुन्दी के लिए फेरोमों ट्राप कितने लगाने जाहिये?",
+   "conf": 0.7317184671551369
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में?",
+   "hyp": "पीन किसान योजना मे कितने पैसे मिलते हैं और कितनी किस्तो में",
+   "conf": 0.7757444148482475
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "hyp": "पसल भीमा योजना मे बाग्वानी पसलो किलिए किसान को कितना प्रीम्यम देना होता है",
+   "conf": 0.7801796010425835
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "hyp": "किसान क्रेटिट काएद की वैद्धा अवदी कुन तैकरता है",
+   "conf": 0.6609981144877841
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "hyp": "पीम कुसुम योजना में सोलर पंप के लिए कुन्सा गधक है",
+   "conf": 0.705825061392392
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "मक्का में फॉल आर्मीवर्म आ गया है, क्या करूँ?",
+   "hyp": "मक्का में फाल आर्मी वर्म आगया है, क्या करूु।",
+   "conf": 0.6588249060945048
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "hyp": "गे हु में पीला रद्वा रोग की पह्चान कैसे करें?",
+   "conf": 0.7208954382626722
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "गुलाबी बोंडअळी नियंत्रणासाठी कापसाचे पीक कधी काढून टाकावे?",
+   "hyp": "भूलाभी भून्ड़ी नियन्त्रना साथी काप साथे पीक कदी कादूंता कावे.",
+   "conf": 0.6623779274159163
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "कापसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "hyp": "काप्सा चास गन लागवरी साथी दोन ओलिन मदिल अन्तर किती तेवावे",
+   "conf": 0.6826874540311063
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "पीएम किसान योजनेत वर्षाला किती रुपये मिळतात?",
+   "hyp": "प्यन किसान योजनेक वर्शाला किती रूपे मेता",
+   "conf": 0.7262422417778839
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "hyp": "पिक्विमा योजनेत रभ्भी पिकान्सा ती किती तक्के हप्ता भ्रावाल अप्तो",
+   "conf": 0.7016350885229977
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "ठिबक सिंचनासाठी अनुदान शेतकऱ्याला कसे मिळते?",
+   "hyp": ".",
+   "conf": 0.0890715878976568
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "सोयाबीनवर चक्रीभुंगा आला तर काय करावे?",
+   "hyp": "सोया भीन्वर चक्री भूंगा आला तर काई करावे",
+   "conf": 0.7301443459127177
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "रब्बी कांद्यासाठी कोणती जात निवडावी?",
+   "hyp": "रब भी कान्द्या साथी कोंती जात निव्डावी",
+   "conf": 0.646752431024253
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "hyp": "How many pheromone traps per hectare should I install for pink bowl warm in cotton?",
+   "conf": 0.7652315599989232
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "What is the economic threshold for pink bollworm damage in cotton bolls?",
+   "hyp": "What is the economic threshold for pink bowlworm damage in cotton balls?",
+   "conf": 0.7156882736442056
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "What spacing is recommended for high density planting of cotton?",
+   "hyp": "What spacing is recommended for high density planting of cotton?",
+   "conf": 0.7598943472964577
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "clean",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "How much money does PM-KISAN give to farmers every year?",
+   "hyp": "How much money does PM Kisan give to farmers every year?",
+   "conf": 0.7541511723666251
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "hyp": "कपास ले गुलाबी सुन्दी किलिए तेरोमों च्राप कितने लगाने जाहे",
+   "conf": 0.7046319974314096
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में?",
+   "hyp": "पीम किसान युजना में किकने पैसे मिनते हैं और किकनी किस्तो में",
+   "conf": 0.6853658234772121
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "hyp": "पसल भीमा योजना में बाग्वानी पसलो के लिए किसान को कितना प्रीन्यम देना होता है",
+   "conf": 0.7786269813340037
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "hyp": "ایسان کریڈک کارڈ کی بیتہ ابھی کون پی کرتا ہے؟",
+   "conf": 0.574503718441287
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "hyp": "तीम कुसुम योजना में सोनर पंप के लिए कोंसा ग़तत है",
+   "conf": 0.6495160706520697
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "मक्का में फॉल आर्मीवर्म आ गया है, क्या करूँ?",
+   "hyp": "मखा में पाल आर्मी वर्म आगया है क्या करनें?",
+   "conf": 0.6549648744721128
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "hyp": "गे हु में पीला रद्वा रोग की बहिजान कैसे करें?",
+   "conf": 0.6907689672853572
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "गुलाबी बोंडअळी नियंत्रणासाठी कापसाचे पीक कधी काढून टाकावे?",
+   "hyp": "बूलाभी भून्ड़ाई मियन्त्रना साखी काप्साद से पीक कदी कादुन्ता कावे",
+   "conf": 0.6419667010488801
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "कापसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "hyp": "ताख्साचा स्गन लागवरी साती तो लोगिम मदिन अंतर किती खेवावे",
+   "conf": 0.5976637575127743
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "पीएम किसान योजनेत वर्षाला किती रुपये मिळतात?",
+   "hyp": "पीन पिसान योजनेग वर्शाला किती रूपे नेता",
+   "conf": 0.6510343940390722
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "hyp": "तीक विमा योजलेद रभ्भी पिकान्सा फीदी तक्के हब्टा ब्रावा लग्तो.",
+   "conf": 0.6582575755174569
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "ठिबक सिंचनासाठी अनुदान शेतकऱ्याला कसे मिळते?",
+   "hyp": "फिबक सिंचना साथी अनुदान शेभ्ट्याला कसे मेंते",
+   "conf": 0.6353193523894766
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "सोयाबीनवर चक्रीभुंगा आला तर काय करावे?",
+   "hyp": "सोया भीन्वर चक्री भून्गा आलातर काई करावे",
+   "conf": 0.6625338087894789
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "रब्बी कांद्यासाठी कोणती जात निवडावी?",
+   "hyp": "رب بھی کاندیہ ساتھی پہنٹی جاتنے وڑا بھی",
+   "conf": 0.5583953108888604
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "hyp": "How many pheromone traps per hectare should I install for pink bowl warm in cotton?",
+   "conf": 0.7471794391640474
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "What is the economic threshold for pink bollworm damage in cotton bolls?",
+   "hyp": "What is the economic threshold for pink bullbomb damage in cotton balls?",
+   "conf": 0.6226729802910136
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "What spacing is recommended for high density planting of cotton?",
+   "hyp": "What spacing is recommended for high density planting of cotton?",
+   "conf": 0.7496578386250817
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr10",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "How much money does PM-KISAN give to farmers every year?",
+   "hyp": "کسی مجھے مجھے اپنی کسان کسان ہوتا ہے جو کسی مجھے ہوتا ہے؟",
+   "conf": 0.33646554098983383
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "कपास में गुलाबी सुंडी के लिए फेरोमोन ट्रैप कितने लगाने चाहिए?",
+   "hyp": "कपास ले गुलाभी सुन्दी किलिए पेरोमों च्राक कितने लगाने चाहे",
+   "conf": 0.6887529325692656
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "पीएम किसान योजना में कितने पैसे मिलते हैं और कितनी किस्तों में?",
+   "hyp": "भी यें किसान लुजना में किकने पैसे मुते हैं और किकने किस्तो में",
+   "conf": 0.5925462658812233
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "फसल बीमा योजना में बागवानी फसलों के लिए किसान को कितना प्रीमियम देना होता है?",
+   "hyp": "पसल भीमा योजना में बाग्वानी पसलो के लिए, किसान को कितना पीम्यम देना होता है",
+   "conf": 0.7182734801850013
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "किसान क्रेडिट कार्ड की वैधता अवधि कौन तय करता है?",
+   "hyp": "کسان پریڈیکٹار کی ویٹسہ ابھی کون پیتا ہے؟",
+   "conf": 0.5093652825557082
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "पीएम कुसुम योजना में सोलर पंप के लिए कौन सा घटक है?",
+   "hyp": "तीन तुसुं योज्ना में सोलर पूंक के लिए कोंसा गितक है",
+   "conf": 0.5873193033361025
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-MadhurNeural",
+   "ref": "मक्का में फॉल आर्मीवर्म आ गया है, क्या करूँ?",
+   "hyp": "मख्ठा में पाल आर्वी बर्न आगया है, या कर्जा?",
+   "conf": 0.5052952155456053
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "hi",
+   "voice": "hi-IN-SwaraNeural",
+   "ref": "गेहूं में पीला रतुआ रोग की पहचान कैसे करें?",
+   "hyp": "ये वो में पीना रत्वा रोग की खंचान कैसे करें?",
+   "conf": 0.598578587600891
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "गुलाबी बोंडअळी नियंत्रणासाठी कापसाचे पीक कधी काढून टाकावे?",
+   "hyp": "भूलाभी बूंदेरी मिंद्रेना साखी, ताब साखे इत भधी काछी ताखावे.",
+   "conf": 0.5820997638763549
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "कापसाच्या सघन लागवडीसाठी दोन ओळींमधील अंतर किती ठेवावे?",
+   "hyp": "काप्साचा स्धन लाग्वरी साखी दों औईप मजीं अंतर कितिख हैवावे",
+   "conf": 0.5590820460881185
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "पीएम किसान योजनेत वर्षाला किती रुपये मिळतात?",
+   "hyp": "تین حسان جو جنہت برشالہ کی تی روپے لیتا",
+   "conf": 0.4573530456030603
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "पीक विमा योजनेत रब्बी पिकांसाठी किती टक्के हप्ता भरावा लागतो?",
+   "hyp": "पीच विमा योजने त्रब्भी पिकान्सा ही पीटी तक्के हब्ता भ्रावा लाख्तों",
+   "conf": 0.5785614475400175
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "ठिबक सिंचनासाठी अनुदान शेतकऱ्याला कसे मिळते?",
+   "hyp": "یہ بک سینچنان ساکی اندام شہف کیا لاتھ کسی میں تھے",
+   "conf": 0.46100580685381365
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-AarohiNeural",
+   "ref": "सोयाबीनवर चक्रीभुंगा आला तर काय करावे?",
+   "hyp": "सोया भींवर शक्ष्री भूंदा आलाच़र काई करागे",
+   "conf": 0.5972202337078921
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "mr",
+   "voice": "mr-IN-ManoharNeural",
+   "ref": "रब्बी कांद्यासाठी कोणती जात निवडावी?",
+   "hyp": "رب بھی کاندیا ساہی پون کی راتنی براوی",
+   "conf": 0.45589392753780844
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "How many pheromone traps per hectare should I install for pink bollworm in cotton?",
+   "hyp": "How many peremon crafts per hectare should I install for pink bull warm in cotton?",
+   "conf": 0.5999053486067432
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "What is the economic threshold for pink bollworm damage in cotton bolls?",
+   "hyp": "What is the economic threshold for think-vote-on-damage-steam-potting loss?",
+   "conf": 0.4828755652335762
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "en",
+   "voice": "en-IN-NeerjaNeural",
+   "ref": "What spacing is recommended for high density planting of cotton?",
+   "hyp": "What spacing is recommended for high-density planting of cotton?",
+   "conf": 0.6245306350101179
+  },
+  {
+   "engine": "whisper-small",
+   "cond": "snr5",
+   "lang": "en",
+   "voice": "en-IN-PrabhatNeural",
+   "ref": "How much money does PM-KISAN give to farmers every year?",
+   "hyp": "اپنی بہت مالی بہت مالی دا سکی انقزان کرتا ہے کہ مجھے بہت پر سکیوں کا مقام ہے؟",
+   "conf": 0.1919192343773075
+  }
+ ]
+}

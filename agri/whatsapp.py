@@ -43,6 +43,29 @@ class CloudAPI:
             "messaging_product": "whatsapp", "to": to, "type": "audio", "audio": {"id": up["id"]}}))
 
 
+class DryRun:
+    """Used when no WhatsApp credentials are configured: replies are recorded instead of sent, so the full webhook
+    flow can be exercised locally with simulated payloads (see README)."""
+    def __init__(self):
+        self.sent = []
+
+    def download_media(self, media_id: str) -> bytes:
+        p = AUDIO_DIR / f"{media_id}"           # local test: media id = file name of an audio file in data/audio
+        if not p.exists():
+            raise FileNotFoundError(f"dry-run media {media_id} not found in {AUDIO_DIR}")
+        return p.read_bytes()
+
+    def send_text(self, to, body):
+        self.sent.append({"type": "text", "to": to, "body": body})
+
+    def send_audio(self, to, ogg):
+        self.sent.append({"type": "audio", "to": to, "bytes": len(ogg)})
+
+
+def transport():
+    return CloudAPI() if WA_TOKEN and WA_PHONE_ID else DryRun()
+
+
 def valid_signature(body: bytes, header: str | None) -> bool:
     if not WA_APP_SECRET:                       # signature check disabled in local dev
         return True

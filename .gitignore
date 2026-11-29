@@ -8,3 +8,4 @@ kb/raw/
 report/*.pdf
 !report/Krishi_Mitra_Voice_Agri_Assistant_Report.pdf
 .DS_Store
+eval/*.log
